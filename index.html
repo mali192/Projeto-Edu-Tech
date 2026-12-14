@@ -1,27 +1,53 @@
 <!DOCTYPE html> <!--Tipo de Documento -HTML-->
 <html lang="pt-br"> 
     <head></html>
-            <title>Edu-Tech - Formacao em Tecnologia </title>
+            <title>Edu-Tech - Formacao em Tecnologia </title> <!-- Titulo que parece na aba do navegador -->
             <meta charset="UTF-8"> <!--Permite acentos, cedilha e carecteres  especiais -->
-            <meta name="viewport" content="width-device-width,initial-scale=1.0">
+            <meta name="viewport" content="width=device-width,initial-scale=1.0"> <!-- adapta o site o tamanho da tela do dispositivo movel-->
+            <meta name="description" content="Conheca os cursos da Edu-Tech"> <!-- Pequena descricao do site para navegodores e compartilhamento-->
+            <link rel="stylesheet" href="../Projeto Edu-Tech/CSS/Style.css"> <!-- linka o codigo HTML com a pagina CCS -->
         </head> <!-- Cabecalho do corpo do site -->
 
     <body> <!--Corpo do site - Conteudo visivel para todos -->
         <header>
             <div>
-                <a href="index.html">Edu<span>Tech</span></a>
+                <a href="index.html" class="logo">Edu<span>Tech</span></a>
             </div>
-                <nav>
-                    <a href="index.html">inicio</a>
-                    <a href="Sobre.html">sobre</a>
-                    <a href="curso.html">Curso</a>
-                    <a href="contato.html">Contato</a>
+                <nav class="menu">
+                    <a href="index.html" calss="ativo">inicio</a>
+                    <a href="PAGES/Sobre.html">sobre</a>
+                    <a href="PAGES/cursos.html">Curso</a>
+                    <a href="PAGES/contato.html">Contato</a>
                 </nav>
         </header>
 
     <!--conteudo da pagina do site-->
-
-
+    <main>
+        <section class="hero">
+                  <div>
+                        <h1>Formacao em Tecnologia para o mercado real</h1>
+                        <p>Aprenda desenvolvimento web, logica e banco de dados com aulas praticas</p>
+                        <a class="btn-primario"  href="cursos.html">Ver cursos</a> 
+                        <a class="btn-secundario"  href="contato.html">Fale conosco</a>                   
+                  </div>  
+        </section>
+        <section class="destaques">   
+               <div>
+                <h2>Por que estudar na Edu-Tech</h2>
+                <div>
+                    <article class="card">
+                        <h3>Porjeto Reais</h3>
+                        <p>Voce desenvolve sites em base em situacoes reais</p>
+                    </article>
+                    <article class="card">
+                         <h3>Suporte com o instrutor</h3>
+                         <p>Acompanhamento durante todo processo</p>   
+                    </article>
+                </div>
+            </div>
+        </section>        
+    
+    </main>
     <!------------------------------->
 
         <footer>

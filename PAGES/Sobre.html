@@ -1,34 +1,79 @@
-<!DOCTYPE html> <!--Tipo de Documento -HTML-->
-<html lang="pt-br"> 
-    <head></html>
-            <title>Edu-Tech - Formacao em Tecnologia </title>
+<!DOCTYPE html> <!-- Específica o Tipo de Documento - HTML 5 -->
+<html lang="pt-BR">
+    <head> <!-- CABEÇA DO SITE - CONFIGURAÇÕES E METADADOS-->
+         <title> Sobre - Edu-Tech </title> <!-- Titulo que parece na aba do navegador -->
             <meta charset="UTF-8"> <!--Permite acentos, cedilha e carecteres  especiais -->
-            <meta name="viewport" content="width-device-width,initial-scale=1.0">
-        </head> <!-- Cabecalho do corpo do site -->
+            <meta name="viewport" content="width=device-width,initial-scale=1.0"> <!-- adapta o site o tamanho da tela do dispositivo movel-->
+            <meta name="description" content="Conheca os cursos da Edu-Tech"> <!-- Pequena descricao do site para navegodores e compartilhamento-->
 
-    <body> <!--Corpo do site - Conteudo visivel para todos -->
-        <header>
-            <div>
-                <a href="index.html">Edu<span>Tech</span></a>
-            </div>
-                <nav>
-                    <a href="../index.html">inicio</a>
-                    <a href="Sobre.html">sobre</a>
-                    <a href="cursos.html">Curso</a>
-                    <a href="pages/contato.html">Contato</a>
+         <style>
+            .sobre{
+                padding: 30px 20px;
+                text-align: center;
+            }
+            .sobre p{
+                    text-align: center;
+            }
+            .valores-lista{
+                list-style: none;
+                padding: 0;
+                text-align: center;
+                text-decoration: none;
+            }
+       </style>
+v       <link rel="stylesheet" href="../CSS/Style.css"> <!-- linka o codigo HTML com a pagina CCS -->
+            <!--Aplica responsividade no site - adapta pra telas menores-->
+    </head>
+
+    <body> <!-- CORPO DO SITE - CONTEÚDO VISÍVEL PARA TODOS-->
+
+        <header class="topo"> <!-- CABEÇALHO DO CORPO DO SITE -->
+                <div class="logo">
+                    <a href="index.html">Edu<span>Tech</span></a>
+                </div>
+                <nav class="menu">
+                    <a href="../index.html">Início</a>
+                    <a href="sobre.html" class="ativo">Sobre</a>
+                    <a href="cursos.html">Cursos</a>
+                    <a href="contato.html">Contato</a>
                 </nav>
+         
         </header>
 
-    <!--conteudo da pagina do site-->
+        <!-- CONTEÚDO DA PÁGINA DO SITE -->
+        <main>
+            <!-- Seção Principal da Página Sobre -->
+              <section class="sobre">
+                    <!-- Título da Página -->
+                     <h2>Sobre a EduTech</h2>
+                    
+                     <!-- Texto falando sobre a empresa -->
+                     <p>A EduTech é uma escola de tecnologia focada em formação prática</p>
+                     
+                     <!-- Subtítulo: Missão da empresa -->
+                     <h3>Nossa Missão</h3>
+                     <p>Transformar vidas por meio da educação tecnológica</p>
 
+                     <!-- Subtítulo: Valores da empresa -->
+                     <h3>Nossos Valores</h3>
+                     
+                     <!-- Lista de valores -->
+                     <ul class="valores-lista">
+                        <li>Compromisso</li>
+                        <li>Inovação</li>
+                        <li>Transparência</li>
+                     </ul>
+              </section>
+            
+        </main>
 
-    <!------------------------------->
+        <!-- -------------------------- -->
 
-        <footer>
-            <p>©2026 Edu-Tech.Todos direitos reservados</p>
+        <footer> <!-- RODAPÉ DO CORPO DO SITE -->
+            <p>©2026 EduTech. Todos direitos reservados</p>
             <p><a href="contato.html">Entre em contato</a></p>
         </footer>
-    </body>
 
+    </body>
 
 </html>

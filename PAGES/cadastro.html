@@ -1,0 +1,57 @@
+<!DOCTYPE html> <!--Tipo de Documento -HTML-->
+<html lang="pt-br"> 
+    <head></html>
+             <title> Cadastro- Edu-Tech</title> <!-- Titulo que parece na aba do navegador -->
+            <meta charset="UTF-8"> <!--Permite acentos, cedilha e carecteres  especiais -->
+            <meta name="viewport" content="width=device-width,initial-scale=1.0"> <!-- adapta o site o tamanho da tela do dispositivo movel-->
+            <meta name="description" content="Conheca os cursos da Edu-Tech"> <!-- Pequena descricao do site para navegodores e compartilhamento-->
+            <link rel="stylesheet" href="../CSS/Style.css"> <!-- linka o codigo HTML com a pagina CCS -->
+        </head> <!-- Cabecalho do corpo do site -->
+
+    <body> <!--Corpo do site - Conteudo visivel para todos -->
+        <header>
+            <div>
+                <a href="index.html" class="logo">Edu<span>Tech</span></a>
+            </div>
+                <nav class="menu">
+                    <a href="/index.html">inicio</a>
+                    <a href="Sobre.html">sobre</a>
+                    <a href="cursos.html">Curso</a>
+                    <a href="contato.html">Contato</a>
+                </nav>
+        </header>
+
+    <!--conteudo da pagina do site-->
+    <main>
+        <section id="FormCadastro" class="cadastro">
+            <h1>cadastro</h1>
+            <p>Crie Sua conta na Edu-Tech</p>
+            <form id="FormCadastro" class="cadastrar">
+                <label for="nomeCadastro" type="text" required></label>
+                <input id="nomeCadastro" type="text" required>
+                <br>
+                <label for="emailcadastro">E-mail</label>
+                <input id="emailcadastro" type="email" required>
+                <br>
+                <label for="senhaCadastro">Senha</label>
+                <input id="senhaCadastro" type="password" required>
+                <br>
+                <label for="confirmasenhacadastro">Confirma senha</label>
+                <input id="confirmasenhacadastro" type="password" required>
+                <br>
+                <button type="submit"> cadastro</button>   
+                <p id="mensagemContato"></p>          
+            </form>
+            <p> Ja possui cadastro uma conta ? <a href="Login.html">Fazer login</p>
+        </section>        
+    </main>
+    <!------------------------------->
+
+        <footer>
+            <p>©2026 Edu-Tech.Todos direitos reservados</p>
+            <p><a href="contato.html">Entre em contato</a></p>
+        </footer>
+    </body>
+
+
+</html>

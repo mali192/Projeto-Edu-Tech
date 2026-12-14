@@ -1,33 +1,54 @@
 <!DOCTYPE html> <!--Tipo de Documento -HTML-->
 <html lang="pt-br"> 
     <head></html>
-            <title>Edu-Tech - Formacao em Tecnologia </title>
+           <title> Contato - Edu-Tech</title> <!-- Titulo que parece na aba do navegador -->
             <meta charset="UTF-8"> <!--Permite acentos, cedilha e carecteres  especiais -->
-            <meta name="viewport" content="width-device-width,initial-scale=1.0">
+            <meta name="viewport" content="width=device-width,initial-scale=1.0"> <!-- adapta o site o tamanho da tela do dispositivo movel-->
+            <meta name="description" content="Conheca os cursos da Edu-Tech"> <!-- Pequena descricao do site para navegodores e compartilhamento-->
+            <link rel="stylesheet" href="../CSS/Style.css"> <!-- linka o codigo HTML com a pagina CCS -->
         </head> <!-- Cabecalho do corpo do site -->
 
     <body> <!--Corpo do site - Conteudo visivel para todos -->
         <header>
             <div>
-                <a href="index.html">Edu<span>Tech</span></a>
+                <a href="index.html"  class="logo">Edu<span>Tech</span></a>
             </div>
-                <nav>
-                    <a href="../index.html">inicio</a>
+                <nav class="menu">
+                    <a href="../index.html" >inicio</a>
                     <a href="Sobre.html">sobre</a>
                     <a href="cursos.html">Curso</a>
-                    <a href="pages/contato.html">Contato</a>
+                    <a href="contato.html" calss="ativo">Contato</a>
                 </nav>
         </header>
 
     <!--conteudo da pagina do site-->
-
-
+    <main>
+            <section id="ContainerFormaContato" class="contato">
+                    <h1> Fale com Edu-Tech</h1>
+                    <p>Tem duvida sobre nossos cursos ? Escreva sua mensagem</p>
+                    <form id="contatoform" class="contatoform">
+                        <label for="Nomecompleto"></label>
+                        <input id ="Nomecompleto" nome= type= texte required></input>
+                        <br>
+                        <label id = "emailcontado" type = "Email" required></label>
+                        <input id="emailcontado" type="email" required></input>
+                        <br>
+                        <label for="MensagemContato">Mensagem</label>
+                        <textarea id="MensagemContato" rows="5" minlength="50"></textarea> 
+                        <br>
+                        <button type="submit">Enviar mensagem</button>  
+                        <p id="mensagemLogin"></p>
+                    </form>
+                      <p>Ainda nao tem uma conta ? Faca a sua agora em <a href="cadastro.html">cadastro</a>
+                </section>
+    </main>
     <!------------------------------->
 
         <footer>
             <p>©2026 Edu-Tech.Todos direitos reservados</p>
             <p><a href="contato.html">Entre em contato</a></p>
         </footer>
+   <script src="../JS/contato.js"></script>
     </body>
 
 
